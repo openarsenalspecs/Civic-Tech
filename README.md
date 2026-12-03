@@ -46,385 +46,360 @@ Organizations are welcome to implement these specifications under their respecti
   [https://roxanneardary.com/civic-tech/](https://roxanneardary.com/civic-tech/)  
   Open source civic technology projects created by Roxanne Ardary focused on transparent, collaborative, and reusable infrastructure for government, emergencies, public data, and civic accountability.
 
-- **Adaptive Render Graph**  
-  [https://roxanneardary.com/adaptive-render-graph/](https://roxanneardary.com/adaptive-render-graph/)  
-  A modular, graph-native visual intelligence system that transforms design systems and media assets into adaptive, interconnected structures for indexing, optimization, and cross-platform rendering.
-
-- [**Aligned Markets Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/7172273974d5363f4503eb7910da5b3431dbe47c/Aligned%20Markets.md)     
-  [https://roxanneardary.com/alignedmarkets/](https://roxanneardary.com/alignedmarkets/)  
-  An open-source transparent equity market infrastructure project focused on verifiable trading, shareholder alignment, and accountable market mechanics.
-
-- [**AppealRight Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/51d1724c2b8b4d266dfc9ee07943a3b3dfeeb2ba/AppealRight.md)  
-[https://roxanneardary.com/appealright/](https://roxanneardary.com/appealright/)  
-AppealRight is an AI-powered property tax assessment analysis system that evaluates comparable sales, assessment calculations, tax relief programs, market trends, and appeal risks. It helps property owners determine whether an assessment reduction may be supportable, estimate potential tax savings, and make an informed decision about whether to appeal.  
-
-- [**ArcaneBuild Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/cbe1a05051624fb9d28ad54ad9d8f37dcba1f495/ArcaneBuild.md)    
-  [https://roxanneardary.com/arcanebuild/](https://roxanneardary.com/arcanebuild/)  
-  High-performance visual application builder with AI-assisted design and modular architecture. AGPLv3
-
-- [**Atlas Urban Intelligence Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/a38c57457ed047d03120627849135a8dc98a4e33/Atlas%20Urban%20Intelligence.md)    
-  [https://roxanneardary.com/atlas-urban-intelligence/](https://roxanneardary.com/atlas-urban-intelligence/)  
-  A modular, privacy-preserving smart city AI system that converts distributed edge data into real-time, event-based urban intelligence for safer and more efficient city operations.
-
-- [**Authensia Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/ce6602b8cfbcf7723201e32d8404f8569b76adaa/Authensia.md)    
-  [https://roxanneardary.com/authensia/](https://roxanneardary.com/authensia/)  
-  An open-source systemic file storage platform focused on immutable verification, end-to-end encryption, and preserving digital ownership through trusted authorship records.  
-
-- [**AxiomCase Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/c594eede61d5a999dbdafbdaf7af9f5225ae6bc1/AxiomCase.md)    
-  [https://roxanneardary.com/axiomcase/](https://roxanneardary.com/axiomcase/)  
-  A modular, state-aware consumer dispute intelligence system that structures complaints, maps them to U.S. consumer protection laws, and generates actionable resolution pathways.  
-
-- [**BlockadeAI Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/3cf5a89aba7c66041a29caf28a82134542655f2a/BlockadeAI.md)    
-  [https://roxanneardary.com/blockadeai/](https://roxanneardary.com/blockadeai/)  
-  AI defense system protecting websites from DoS/DDoS attacks with predictive mitigation. AGPLv3
-
-- **BreakSignal**  
-  [https://roxanneardary.com/breaksignal/](https://roxanneardary.com/breaksignal/)  
-  An open-source AI audit framework that exposes inconsistency at scale by measuring truthfulness, transparency, and response stability across AI systems.
-
-- [**BridgeBuddy Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/f923335837bb10e85e75be4e37c33547e7b2b7fe/BridgeBuddy.md)    
-  [https://roxanneardary.com/bridgebuddy/](https://roxanneardary.com/bridgebuddy/)  
-  A secure, AI-guided platform that helps senior citizens navigate government services through simple, step-by-step assistance with accessibility-first design.
-
-- [**BuildOracle Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/ceb0ef91b43f6ee72035e2b832a8a22f9dc71bca/BuildOracle.md)    
-  [https://roxanneardary.com/buildoracle/](https://roxanneardary.com/buildoracle/)  
-  An open-source AI-powered zoning and environmental simulation platform that evaluates building projects for compliance, impact, and sustainability before approval.
-
-- [**BurpAlert Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/7c85555e002380418ded8d29be54c1eca2a97e55/BurpAlert.md)    
-  [https://roxanneardary.com/burpalert/](https://roxanneardary.com/burpalert/)  
-  AI platform for volcano monitoring, tracking seismic activity, gas emissions, eruptions, and subtle volcanic sounds. AGPLv3
-
-- [**CareerOS-X Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/ca0d81b5e897ce491edc283c65632482046efb46/CareerOS-X.md)  
-  [https://roxanneardary.com/careeros-x/](https://roxanneardary.com/careeros-x/)  
-  A modular, open-source AI engine that replicates and expands LinkedIn Premium features — without subscriptions — giving users full ownership of their professional data in a privacy-first, federated architecture.  
-
-- [**Carenex Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/f9227f4f901da360c0e48e58aa30d98681dfb0c8/Carenex.md)    
-  [https://roxanneardary.com/carenex/](https://roxanneardary.com/carenex/)  
-  HIPAA-compliant AI platform helping users find optimal health insurance plans with predictive claims analysis. AGPLv3
-
-- [**ChameleonAI Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/00cc26496681614a8f7775cd6b59103f562ae5e7/ChameleonAI.md)    
-  [https://roxanneardary.com/chameleonai/](https://roxanneardary.com/chameleonai/)  
-  An open-source, hardware-agnostic AI inference optimization engine that dynamically improves performance across any chip through adaptive, self-learning optimization and cross-platform execution. AGPLv3  
-
-- [**CharityLens Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/7e67ccfd9cd44375b7ebc78c287df4ea5f1030d7/CharityLens.md)    
-  [https://roxanneardary.com/charitylens/](https://roxanneardary.com/charitylens/)  
-  An AI-powered, AGPL-3.0+ digital PR and charitable campaign system designed to help plan, validate, promote, and optimize fundraising efforts with transparency, compliance, and measurable impact.  
-
-- **CivicLayer**  
-  [https://roxanneardary.com/civiclayer/](https://roxanneardary.com/civiclayer/)  
-  An open-source civic transparency system for generating, analyzing, and auditing district maps using population data, verified residency metrics, and fairness-based evaluation tools.
-
-- [**CivicTrust Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/2253481f33558fedcb227b76276c495454cfb7e3/CivicTrust.md)  
-  [https://roxanneardary.com/civictrust/](https://roxanneardary.com/civictrust/)  
-  A privacy-first, open-source accountability layer that ensures autonomous agents have verifiable identities, human-anchored stewardship, traceable actions, and enforceable rules.
-
-- **ClearSignal**  
-  [https://roxanneardary.com/clearsignal/](https://roxanneardary.com/clearsignal/)  
-  Maps telecom companies, infrastructure, ownership hierarchies, and coverage worldwide with transparent, verifiable data. AGPLv3
-
-- [**CodexAtlas Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/4d716dd96a6a30c5cae48d4cdf09337304358bb0/CodexAtlas.md)  
-  [https://roxanneardary.com/codexatlas/](https://roxanneardary.com/codexatlas/)  
-  Hybrid AI connecting global legal systems to build a knowledge graph with predictive reasoning and public summaries. AGPLv3  
-
-- **CommonsProtocol**  
-  [https://roxanneardary.com/commonsprotocol/](https://roxanneardary.com/commonsprotocol/)  
-  An open-source civic transparency platform that provides a federated, auditable public ledger for campaign finance, government spending, and civic accountability systems.
-
-- [**ConstitutionTrace Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/738476eb5b4da8236be962866c1f3f727103c330/ConstitutionTrace.md)    
-  [https://roxanneardary.com/constitutiontrace/](https://roxanneardary.com/constitutiontrace/)  
-  ConstitutionTrace is an open-source, AI-assisted civic transparency platform that transforms verified court records and citizen testimony into structured, searchable data for analyzing judicial decisions, constitutional issues, and court outcomes.  
-
-- [**CureLens Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/f619a5aab73ed98fe1898f0d0b1b684efac1b8cb/CureLens.md)  
-  [https://roxanneardary.com/curelens/](https://roxanneardary.com/curelens/)  
-  An open-source platform that analyzes clinical trial data to compare placebo and treatment outcomes, flag anomalies, and uncover patterns in medical efficacy and natural response.  
-
-- **CurrenSee**  
-  [https://roxanneardary.com/currensee/](https://roxanneardary.com/currensee/)  
-  An open-source platform that reveals the corporate ownership and complete supply chain behind all U.S. energy sources. AGPLv3
-
-- [**DecisionAI Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/cc54ae281b8834cbc269fcc416465e6dd5ec118c/DecisionAI.md)    
-  [https://roxanneardary.com/decisionai/](https://roxanneardary.com/decisionai/)  
-  An open-source AI financial intelligence platform that simplifies investment disclosures, explains shareholder voting, and delivers forecasting and regulatory-aware insights to support informed financial decisions. AGPLv3
-
-- [**Demographica Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/bebb49df43d5036fb4e25da925271c64e7285fbe/Demographica.md)    
-  [https://roxanneardary.com/demographica/](https://roxanneardary.com/demographica/)  
-  An open-source civic data platform that transforms government demographic datasets into interactive, searchable insights across locations worldwide.
-
-- [**Distributed Manufacturing Infrastructure Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/a820990c61ea57dede52af73c7ef50e7999d5259/Distributed%20Manufacturing%20Infrastructure.md)  
-[https://roxanneardary.com/distributed-manufacturing-infrastructure/](https://roxanneardary.com/distributed-manufacturing-infrastructure/)  
-Distributed Manufacturing Infrastructure is an open-source specification for transforming traditional manufacturing plants into shared, rentable industrial facilities where independent engineers, inventors, startups, and manufacturers can access machinery, robotics, production space, engineering resources, and manufacturing services. Its modular architecture combines AI-assisted facility conversion, advanced scheduling, pricing, finance, manufacturing, quality, safety, intellectual property, equipment marketplaces, shipping, and distributed manufacturing networks.  
-
-- [**Earthmesh Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/1240a16dfcdcc484d3287acd1c7b05cd5792616b/EarthMesh.md)    
-  [https://roxanneardary.com/earthmesh/](https://roxanneardary.com/earthmesh/)  
-  Environmental intelligence platform monitoring air, water, soil, noise, and flood conditions in real-time with predictive analytics. AGPLv3
-
-- [**EquaWorld Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/0750d8001e0bd1be8b794a76b9833db6543dbb5b/EquaWorld.md)    
-  [https://roxanneardary.com/equaworld/](https://roxanneardary.com/equaworld/)  
-  EquaWorld is an open-source AI-powered lifecycle cost analysis and allocation system that calculates production, maintenance, repair, and replacement costs and transparently distributes them among users based on geography, population, usage, and defined profit margins.
-
-- [**EternaSphere Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/c1c14818c07703c6a931ead4e0f8c4b302a032ab/EternaSphere.md)    
-  [https://roxanneardary.com/eternasphere/](https://roxanneardary.com/eternasphere/)  
-  An open-source AI system designed to model global economic, environmental, and social systems to support equitable resource distribution, sustainability, and long-term planetary resilience. AGPLv3
-
-- [**FlexiPrice Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/9b066ab5a9e6786caf7494a959dd2e4b87415bd6/FlexiPrice.md)    
-  [https://roxanneardary.com/flexiprice/](https://roxanneardary.com/flexiprice/)  
-  An open-source, modular dynamic pricing platform that provides real-time market intelligence, automated pricing recommendations, competitive pricing strategies, and customizable industry-specific modules for intelligent pricing across real estate, retail, services, and other markets.  
-
-- [**Fundamenta Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/392a635d0223444a61b07553dc1a5d88e83b9c02/Fundamenta.md)   
-  [https://roxanneardary.com/fundamenta/](https://roxanneardary.com/fundamenta/)  
-  An open-source, AI-driven government budgeting platform that enables transparent, accountable, and intelligent public financial management.
-
-- [**GameCommons Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/a4b553ef7b56913ee733c5b1e50b7c24c2af53ef/GameCommons.md)  
-  [https://roxanneardary.com/gamecommons/](https://roxanneardary.com/gamecommons/)  
-  GameCommons is an open-source, federated multiplayer gaming platform that enables communities to create, host, and connect community-owned game worlds through a modular server ecosystem. It provides shared infrastructure for federation, matchmaking, chat, analytics, funding, rewards, and extensible game modules while allowing independent communities to maintain control of their servers.
-
-- **GovGraph**  
-  [https://roxanneardary.com/govgraph/](https://roxanneardary.com/govgraph/)  
-  An open graph of public systems that connects social media activity, campaign finance disclosures, and public institutional data into a unified, transparent analysis framework.
-
-- [**GuardianEcho Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/689b7a11db020961dce99ae811d4272b40d53603/GuardianEcho.md)    
-  [https://roxanneardary.com/guardianecho/](https://roxanneardary.com/guardianecho/)  
-  An open-source, encrypted, identity-verified whistleblower reporting platform that enables families to safely submit and track reports of institutional threats while preserving strict privacy and anonymity protections.
-
-- [**HabitaSense Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/95f5c88fc173362cd294ec46757e5c4e1953c632/HabitaSense.md)    
-  [https://roxanneardary.com/habitasense/](https://roxanneardary.com/habitasense/)  
-  An open-source AI-powered platform that delivers transparent, data-driven analysis of rental and home ownership markets. AGPLv3
-
-- [**IdeaSphere Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/4fbe0af18073ce823ac626ffd0a1fb25bb4434b4/IdeaSphere.md)    
-  [https://roxanneardary.com/ideasphere/](https://roxanneardary.com/ideasphere/)  
-  An open-source AI-powered platform that maps the evolution of scientific ideas, publications, patents, and breakthroughs, visualizing the global tree of human knowledge with full attribution to contributors.  
-
-- [**Immutable Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/3a30d2ea59bfb56ece4b2b153ae960e520e39929/Immutable.md)    
-  [https://roxanneardary.com/immutable/](https://roxanneardary.com/immutable/)  
-  An open-source, encrypted life tracking and identity record system designed to securely preserve, verify, and unify citizen records across legal, governmental, and historical systems. AGPLv3
-
-- [**InfraOpen Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/dec3fa13840a453b38cdfb76a14695f307594a1f/InfraOpen.md)    
-  [https://roxanneardary.com/infraopen/](https://roxanneardary.com/infraopen/)  
-  Open-source platform providing state-by-state electricity and internet provider profiles, compliance, and sustainability metrics. AGPLv3
-
-- [**IntelliTunnel Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/e89dbd55d3b5859adce8aa96e0b4e83f566009c1/IntelliTunnel.md)    
-  [https://roxanneardary.com/intellitunnel/](https://roxanneardary.com/intellitunnel/)  
-  An adaptive multi-path networking system that continuously finds the fastest and most reliable connection using parallel routing, predictive optimization, and instant failover.
-
-- [**IntentGraph Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/21a349bb3c1c0a4eb95485834b97e055e2e6d62c/IntentGraph.md)    
-  [https://roxanneardary.com/intentgraph/](https://roxanneardary.com/intentgraph/)  
-  An open-source AI-powered privacy intelligence system that detects cookies and trackers, maps their data-sharing relationships, and explains their intent in real time.
-
-- [**Internal Credit Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/3df0641b0d47cd86b219a296a57410628b94fd0d/Internal%20Credit.md)  
-[https://roxanneardary.com/internal-credit/](https://roxanneardary.com/internal-credit/)  
-An AI-powered modular financial platform that enables users to borrow against their own savings while continuing to earn returns on deposited capital.
-
-- [**Kova Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/f0b3302e61d6dc4c7a3d0a93b1f3c35ac3c8dd50/Kova.md)    
-  [https://roxanneardary.com/kova/](https://roxanneardary.com/kova/)  
-  Guardrails for the AI era; a modular AI governance framework that enforces policy-driven control over AI, web access, and system-level actions across consumer and enterprise environments.
-
-- [**LeaseTrack Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/caa7790077047102054585cf67f684a0bf804efd/LeaseTrack.md)    
-  [https://roxanneardary.com/leasetrack/](https://roxanneardary.com/leasetrack/)  
-  An open source AI platform that analyzes U.S. rental markets to identify affordability gaps, ownership patterns, and landlord compliance issues. AGPLv3
-
-- [**LittleCode Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/b5326a00510c054ca5e4e69cd780ae486ea719ca/LittleCode.md)    
-  [https://roxanneardary.com/littlecode/](https://roxanneardary.com/littlecode/)  
-  AI design canvas converting natural language prompts into production-ready front-end code. AGPLv3
-
-- [**Loadly Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/625daf569aa8f1dc221f25637c4af01043d072fc/Loadly.md)  
-[https://roxanneardary.com/loadly/](https://roxanneardary.com/loadly/)  
-An open, modular freight marketplace specification that standardizes secure, transparent, and interoperable connections between shippers and verified independent carriers through bidding, tracking, compliance, and payment systems.
-
-- **LodgingMap**  
-  [https://roxanneardary.com/lodgingmap/](https://roxanneardary.com/lodgingmap/)  
-  An open-source civic data platform that maps extended-stay hotels across the United States and connects them to public records, ownership structures, and financing data.
-
-- **LoyalCredit Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/b73215bf7c87f7d80b19b23f74c3c3fa7fbe9af0/LoyalCredit.md)  
-[https://roxanneardary.com/loyalcredit/](https://roxanneardary.com/loyalcredit/)  
-LoyalCredit is an open source, relationship-based credit specification that builds lending trust through demonstrated repayment and progresses qualified borrowers from secured to unsecured lending through the Credit Trust Ladder. Late payments reduce credit standing, while default permanently ends the borrower's lending relationship with the specific business that recorded it.
-
-- [**MachinaCore Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/7e74828f6b785e61970d01c464847021d56fbfc3/MachinaCore.md)    
-  [https://roxanneardary.com/machinacore/](https://roxanneardary.com/machinacore/)  
-  An open-source autonomous engineering intelligence system that builds, improves, and evolves software over time.
-
-- **MediscopeLedger**  
-  [https://roxanneardary.com/mediscopeledger/](https://roxanneardary.com/mediscopeledger/)  
-  An open-source platform delivering compliance, pricing transparency, and performance insights for medical products, providers, and procedures.
-
-- **MolecularAI**  
-  [https://roxanneardary.com/molecularai/](https://roxanneardary.com/molecularai/)  
-  An open-source modular platform for molecular intelligence, gene therapy research, nanotechnology, digital twins, autonomous scientific discovery, and advanced molecular design.
-
-- [**NeuraTrust Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/6978d9413922b1719950b001f647a6772b0bb24f/NeuraTrust.md)    
-  [https://roxanneardary.com/neuratrust/](https://roxanneardary.com/neuratrust/)  
-  An open-source, human-accountable AI platform focused on transparent governance, provable safety, and auditable intelligence systems.  
-
-- [**NeuroGrid Module Sepcification**](https://github.com/openarsenalspecs/Civic-Tech/blob/857a72ef17a183bc91b42d3b7e1701823aa49216/NeuroGrid.md)    
-  [https://roxanneardary.com/neurogrid/](https://roxanneardary.com/neurogrid/)   
-  A modular, open-source autonomous intelligence protocol for coordinating multi-agent AI swarms with verifiable execution, structured collaboration, and specification-driven integrity.  
-
-- [**Nimbus Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/afd6575a404ec4472a2ba2a506a67e031679cd2f/Nimbus.md)    
-  [https://roxanneardary.com/nimbus/](https://roxanneardary.com/nimbus/)  
-  An open-source global weather app providing hyperlocal forecasts, real-time updates, and verifiable data. AGPLv3  
-
-- **Open Arsenal Codeberg**  
-  [https://roxanneardary.com/open-arsenal-codeberg/](https://roxanneardary.com/open-arsenal-codeberg/)  
-  An ambitious open-source collection of modular project concepts, tools, and applications focused on decentralization, privacy, AI, finance, governance, and interconnected systems.
-
-- **OpenBirth Platform**  
-[https://roxanneardary.com/openbirth-platform/](https://roxanneardary.com/openbirth-platform/)  
-OpenBirth Platform is an open source demographic intelligence system designed to collect, validate, analyze, and visualize birth statistics across countries, states, provinces, municipalities, cities, towns, and communities worldwide. Built with a modular architecture, it provides transparent data infrastructure for researchers, governments, and organizations studying population trends through open demographic data.  
-
-- [**OpenCareerForecast Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/004ef1d85130b8e7d81206c9e19822b89387ef89/OpenCareerForecast.md)    
-  [https://gitlab.com/Roxanne_Ardary/opencareerforecast](https://gitlab.com/Roxanne_Ardary/opencareerforecast)  
-  An AGPL 3.0+ open-source career intelligence platform that helps users discover the true cost of their career path through education ROI analysis, cost-of-living comparisons, debt modeling, and future workforce forecasting.
-
-- [**OpenEnergyOS Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/6cee27448ce471b9e83fc7e6279b7a13ce03690e/OpenEnergyOS.md)    
-  [https://roxanneardary.com/openenergyos/](https://roxanneardary.com/openenergyos/)  
-  A specification-driven, modular energy transition platform for simulating, optimizing, and executing large-scale shifts away from oil dependency using physics-based, economic, and regulatory modeling.  
-
-- [**Open Intelligence Stack Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/9dc78c1920cb2446ac0b2d3b54ccc8b25a10121c/Open%20Intelligence%20Stack.md)    
-  [https://roxanneardary.com/open-intelligence-stack/](https://roxanneardary.com/open-intelligence-stack/)  
-  Open Intelligence Stack (OIS) is a modular AI governance specification that structures multi-agent systems into specialized, human-supervised modules with built-in legal analysis, evidence scoring, and full provenance tracking. It ensures every decision is transparent, auditable, and compliant by design, with accountability enforced across all layers of the system.  
-
-- [**OpenRange Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/3b562c57c0c8b8190f6391b52cf326e6e089250e/OpenRange.md)    
-  [https://roxanneardary.com/openrange/](https://roxanneardary.com/openrange/)  
-  An open source civic intelligence platform that maps real-world affordability across every town and city in America and connects it to jobs, income, and opportunity through explainable AI.  
-
-- [**OpenSkill Registry Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/414fc01e538320ba2aab03137087719e424a0568/OpenSkill%20Registry.md)    
-  [https://roxanneardary.com/openskill-registry/](https://roxanneardary.com/openskill-registry/)  
-  A privacy-first, AI-powered open-source platform that connects verified individuals with real-world skills to local, short-term, and flexible work opportunities.
-
-- [**OperatorFirst Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/e1ec9e8bfda549193873ee041b72ebbbbe9293d2/OperatorFirst.md)    
-  [https://roxanneardary.com/operatorfirst/](https://roxanneardary.com/operatorfirst/)  
-  An open-source, self-hosted observability platform with distributed probes, cryptographic verification, and consensus-based monitoring for operator-owned infrastructure. AGPLv3
-
-- [**OrePulse Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/c4029139c0dbb3da08729f019822fce425869727/OrePulse.md)    
-  [https://roxanneardary.com/orepulse/](https://roxanneardary.com/orepulse/)  
-  Tracks magnetic minerals in the U.S. with geospatial data, corporate intelligence, and predictive analytics. AGPLv3
-
-- [**OriginType Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/b2f1346b15713ac1e8f2cfbb77a1fd08c19a9ad1/OriginType.md)    
-  [https://gitlab.com/Roxanne_Ardary/origintype](https://gitlab.com/Roxanne_Ardary/origintype)  
-  An open-source AI handwriting tutor that teaches print, cursive, signature development, and typography through adaptive lessons, printable worksheets, and intelligent handwriting analysis.
-
-- [**ParcelPlanner Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/6f56c56e3f5bc431342c7fc63cf80318e91c2630/ParcelPlanner.md)    
-  [https://roxanneardary.com/parcelplanner/](https://roxanneardary.com/parcelplanner/)  
-  An open-source property intelligence platform that helps users determine what can legally be built, modified, or developed on a parcel of land using official zoning laws and government regulations.
-
-- [**PassTheMic Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/dcc2993fbced3d544a576e1d7ad5660b97247b5a/PassTheMic.md)    
-[https://roxanneardary.com/passthemic/](https://roxanneardary.com/passthemic/)  
-PassTheMic is a voice-first AI language tutor and conversation coach that combines language learning with conversational skills, including active listening, manners, gratitude, dialect awareness, speech-speed control, and conversational reciprocity. With selectable AI instructor characters, language-specific modules, roleplay, pronunciation training, and lip-sync capabilities, PassTheMic helps students communicate more fluently, confidently, respectfully, and naturally.  
-
-- [**PhilanthroMetrics Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/67e371a0d97d543aa05cbbc96d0eaf80daa3cd91/PhilanthroMetrics.md)    
-  [https://roxanneardary.com/philanthrometrics/](https://roxanneardary.com/philanthrometrics/)  
-  An open-source platform that analyzes nonprofit financial disclosures and public communications to measure charitable impact with transparent, reproducible metrics. AGPLv3  
-
-- [**Phonic Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/aa1def2d3b10773e0b0bd38deba2cfb21fa4265a/Phonic.md)    
-  [https://roxanneardary.com/phonic/](https://roxanneardary.com/phonic/)  
-  An open-source AI-powered call interception system that detects and blocks robocalls, transcribes voicemails, and intelligently manages all incoming and outgoing phone communications. AGPLv3  
-
-- [**PlotLedger Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/ec59a6a5097a0c5018a38a9bc5a7a5506a717093/PlotLedger.md)  
-  [https://roxanneardary.com/plotledger/](https://roxanneardary.com/plotledger/)  
-  The Future of Parcel Intelligence, an open-source AI platform that unifies large land parcel data, zoning laws, permits, and ownership records into a single national intelligence system.  
-
-- [**PressFixAI Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/c0c88e621223ca0c03e80228a3963f38f68ac313/PressFix%20AI.md)    
-  [https://roxanneardary.com/pressfixai/](https://roxanneardary.com/pressfixai/)  
-  An open-source WordPress optimization engine that analyzes site performance, SEO, and Search Console issues to provide explainable, human-approved fix recommendations.
-
-- [**ProductionMind Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/85993b70730e82eeaf5f199dc735ad849b6acfff/ProductionMind.md)  
-[https://roxanneardary.com/productionmind/](https://roxanneardary.com/productionmind/)
-An open-source, graph-native manufacturing intelligence platform that connects every machine, process, and decision through modular systems, predictive analytics, digital twins, and AI-driven industrial optimization.
-
-- [**Prudentia Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/ad19d882ae0063f0dbaee6994749893d05b78337/Prudentia.md)    
-  [https://roxanneardary.com/prudentia/](https://roxanneardary.com/prudentia/)  
-  An open source Enterprise Strategic Intelligence Platform that helps organizations make explainable, long-term decisions by modeling consequences, risks, and business resilience before action is taken.  
-
-- **PulseCheck**  
-  [https://roxanneardary.com/pulsecheck/](https://roxanneardary.com/pulsecheck/)  
-  A dynamic code intelligence platform that monitors runtime behavior to detect TODOs, anti-distillation tricks, and security or safety issues using AI-driven analysis. AGPLv3
-
-- [**RAISE Modular Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/a8d01f9deb5c1cdb262dc598dac97ddea7824b31/RAISE.md)    
-  [https://roxanneardary.com/raise/](https://roxanneardary.com/raise/)  
-  AI early warning system predicting hazards and delivering actionable alerts for floods, storms, wildfires, disease outbreaks, and more. AGPLv3
-
-- [**Rally Copilot Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/72e499f8936b9a9bf0a95d790e76457f592f232f/Rally%20Copilot.md)  
-  [https://roxanneardary.com/rally-copilot/](https://roxanneardary.com/rally-copilot/)  
-  A modular, rules-based Rally course design and optimization platform that combines federation-aware rule systems, spatial validation, and AI-assisted tools to help design, validate, and refine competition-ready Rally courses.
-
-- [**Resource Atlas Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/259db68a8c967ac714ffcd506298d38980a2f9b8/Resource%20Atlas.md)    
-  [https://roxanneardary.com/resource-atlas/](https://roxanneardary.com/resource-atlas/)  
-  An open-source intelligence platform that helps nations and communities identify resources, reduce dependencies, close workforce and infrastructure gaps, and generate 36-month revitalization roadmaps focused on resilience, self-sufficiency, and local prosperity.
-
-- [**RetailHub Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/320d943a75467eac34add7429d0bc1243a8b4bc2/RetailHub.md)    
-  [https://roxanneardary.com/retailhub/](https://roxanneardary.com/retailhub/)  
-  A modular AI-powered Commerce Operating System that connects customers with products through intelligent search, recommendations, automation, and retail intelligence.
-
-- [**RevealAI Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/69b5c2d6d81ad108fda959204b843a212bb41511/RevealAI.md)    
-  [https://roxanneardary.com/revealai/](https://roxanneardary.com/revealai/)  
-  An open-source platform that uses AI to analyze and explain how algorithms shape what you see online, making hidden ranking and recommendation systems transparent and understandable. 
-
-- [**Road Systems Watch Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/ba44f68dc161d0c39abd3d0ca07cfd42f0ab7758/Road%20Systems%20Watch.md)    
-  [https://roxanneardary.com/road-systems-watch/](https://roxanneardary.com/road-systems-watch/)  
-  An open-source civic infrastructure platform that maps, tracks, and explains road construction activity, funding flows, and contractor involvement across jurisdictions as a living record of public infrastructure.  
-
-- [**Sapient Eval Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/89e2b84f74ca87148d17890f3eaa539e378cbb06/Sapient%20Eval.md)    
-  [https://roxanneardary.com/sapient-eval/](https://roxanneardary.com/sapient-eval/)  
-  An open-source, AGPL-3.0+ compliant benchmarking framework for empirically evaluating synthetic intelligence systems across accuracy, speed, efficiency, and reasoning performance.
-
-- **ScriptFlow**  
-[https://roxanneardary.com/scriptflow/](https://roxanneardary.com/scriptflow/)  
-ScriptFlow is an open-source, multi-agent AI screenplay specification that transforms diaries, journals, and personal experiences into cinematic stories through a modular content drill-down architecture. Powered by The Storytelling Swarm, it uses specialized AI agents to analyze characters, emotions, timelines, themes, and events to create feature films, television scripts, documentaries, and other narrative formats.
-
-- [**SecureCivic Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/371e641ad1c495c589aaac9f74629a8ba110e9c9/SecureCivic.md)    
-  [https://roxanneardary.com/securecivic/](https://roxanneardary.com/securecivic/)  
-  A citizen-built, open source identity verification system designed for SSA adoption that enables privacy-first, real-time verification and fraud protection without reliance on private data brokers. AGPLv3  
-
-- [**Shoebox+ Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/e31ef264a0cfabddd9afdc825a5c6c5a3d3bb09e/Shoebox.md)    
-  [https://roxanneardary.com/shoebox/](https://roxanneardary.com/shoebox/)  
-  AI platform maximizing Health Savings Account benefits with tracking, IRS compliance, and investment recommendations. AGPLv3
-
-- [**Solvia AI Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/23f4b344406257f1eb1b5be6939bc969da2e293e/Solvia%20AI.md)    
-  [https://roxanneardary.com/solviaai/](https://roxanneardary.com/solviaai/)  
-  An open-source AI platform for simulating, designing, and optimizing safe, zero-waste, disaster-resilient fusion reactor systems through collaborative global development. AGPLv3
-
-- [**Solvra Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/1f4c4c839a418c64b9b0df97467b53cb7a1424a2/Solvra.md)    
-  [https://roxanneardary.com/solvra/](https://roxanneardary.com/solvra/)  
-  A transparent engine for controlled amortization that models loans using a capped-interest system and evenly distributed payments across the full term.
-
-- [**StatuteMind Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/2b2b4990cecc7e10499dfa86f805820ac20df901/StatuteMind.md)  
-  [https://roxanneardary.com/statuemind/](https://roxanneardary.com/statuemind/)  
-  AI module ensuring LLM responses comply with laws and provide risk scoring and legal guidance. AGPLv3  
-
-- **SwapCell**  
-  [https://roxanneardary.com/swapcell/](https://roxanneardary.com/swapcell/)  
-  A modular, open-source smartphone platform with AI-driven system management and capability-based device connectivity. AGPLv3
-
-- [**Syntara Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/d2b85950f618f97f234d2f3474eb7214017b4cf1/Syntara.md)    
-  [https://roxanneardary.com/syntara/](https://roxanneardary.com/syntara/)  
-  A Vendor Independence Operating System that models enterprise infrastructure, detects vendor lock-in, and generates safe, reversible migration pathways toward infrastructure autonomy.
-
-- [**TokenCycle 2.0 Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/370bb5c43e7a42a044e84de54d68e35dfc1a09ac/TokenCycle.md)  
-  [https://roxanneardary.com/tokencycle/](https://roxanneardary.com/tokencycle/)  
-  An open-source circular infrastructure platform that transforms urban waste systems into integrated networks for recycling, composting, energy recovery, and tokenized community rewards.  
-
-- [**TransitMemory Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/14c67f6120c82a2af40a9eef1e04ff68777b535f/TransitMemory.md)  
-[https://roxanneardary.com/transitmemory/](https://roxanneardary.com/transitmemory/)  
-TransitMemory is an open source specification for custom transportation systems with intelligent routing, ETA and traffic intelligence, route optimization, driver knowledge, daily stop management, and institutional transportation memory. Its modular architecture allows organizations to build customized communication and operational modules while extending the Core with optional plugins for real-time tracking, GPS, mapping, traffic, weather, fleet management, and AI-powered transportation analysis.  
-
-- [**TrueOwnerOS Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/1d14a88fe035609a9ba8090d313213dd8fca1332/TrueOwnerOS.md)  
-  [https://roxanneardary.com/trueowneros/](https://roxanneardary.com/trueowneros/)  
-  An open-source AI-powered infrastructure transparency platform that maps mission-critical corporate properties and reveals the true ownership structures behind them.  
-
-- [**Umbrix Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/db85432f69724de3e92062d1c04d5158869e6bad/Umbrix.md)  
-  [https://roxanneardary.com/umbrix/](https://roxanneardary.com/umbrix/)  
-  Open-source VPN with multi-node chaining, AI-assisted privacy, and post-quantum-ready cryptography. AGPLv3
-
-- [**Universal Appliance Standard Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/e1cf277d8492875b1a96e39be23bf5719d80f213/Universal%20Appliance%20Standard.md)  
-[https://roxanneardary.com/universal-appliance-standard/](https://roxanneardary.com/universal-appliance-standard/)  
-The Universal Appliance Standard (UAS) is an open-source framework for designing modular, customizable, energy-efficient appliances using virtual-first CAD, standardized engineering, advanced materials, and reproducible testing. It enables appliances to be locally manufactured, AI-assisted in sourcing and assembly, repaired, upgraded, and continuously improved through a shared open-source ecosystem.
-
-- [**World Expedition Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/e91333c17ca2a293c30abd287c320c57e31d5373/World%20Expedition.md)  
-[https://roxanneardary.com/world-expedition/](https://roxanneardary.com/world-expedition/)  
-World Expedition is an open source higher education specification that uses AI to connect students' academic and career goals with real-world destinations, historical perspectives, professional experiences, and emerging opportunities. Its modular architecture transforms travel and exploration into structured experiential learning through AI-assisted journey planning, firsthand observation, reflection, assessment, and career development.  
-
-- [**Zentis Module Specification**](https://github.com/openarsenalspecs/Civic-Tech/blob/478d572676912516b61d82748c0ae414b34f9952/Zentis.md)    
-  [https://roxanneardary.com/zentis/](https://roxanneardary.com/zentis/)  
-  Infrastructure for interpretive governance, separating platform policy analysis from probabilistic legal risk modeling with transparent, explainable outputs.
+[**AIChauffeur**](https://roxanneardary.com/aichauffeur/)  
+AI driving efficiency coach for vehicles, providing real-time coaching and predictive energy optimization. AGPLv3
+
+[**ArcaneBuild**](https://roxanneardary.com/arcanebuild/)  
+High-performance visual application builder with AI-assisted design and modular architecture. AGPLv3
+
+[**Aurea**](https://roxanneardary.com/aurea/)  
+[Current Aurea specification](https://roxanneardary.com/aurea-specification/)  
+AI-powered IaC security platform scanning Terraform, Kubernetes, Docker, and Ansible for vulnerabilities and misconfigurations. AGPLv3
+
+[**Audiovista**](https://roxanneardary.com/audiovista/)  
+Cinematic AI engine synchronizing audio and video for VR/AR and interactive content creation. AGPLv3
+
+[**AxonBot**](https://roxanneardary.com/axonbot/)  
+Robotics and IoT platform connecting, automating, and monitoring devices with predictive automation and modular extensibility. AGPLv3
+
+[**BioFoundry**](https://roxanneardary.com/biofoundry/)  
+An open-source computational biology platform for primer design, genome validation, and CRISPR-aware experimental planning, built to enable seamless workflows from DNA sequence input to validated experimental design. AGPLv3
+
+[**BlockadeAI**](https://roxanneardary.com/blockadeai/)  
+AI defense system protecting websites from DoS/DDoS attacks with predictive mitigation. AGPLv3
+
+[**BranchWeb**](https://roxanneardary.com/branchweb/)  
+AI-powered platform turning GitHub/GitLab repositories into interactive, deployable websites. AGPLv3
+
+[**BurpAlert**](https://roxanneardary.com/burpalert/)  
+AI platform for volcano monitoring, tracking seismic activity, gas emissions, eruptions, and subtle volcanic sounds. AGPLv3
+
+[**Carenex**](https://roxanneardary.com/carenex/)  
+HIPAA-compliant AI platform helping users find optimal health insurance plans with predictive claims analysis. AGPLv3
+
+[**Chainly**](https://roxanneardary.com/chainly/)  
+An open-source AI-powered data flow intelligence system that traces and visualizes how user data moves across services after login events, revealing hidden third-party and broker networks. AGPLv3
+
+[**CircuitPath**](https://roxanneardary.com/circuitpath/)  
+An open-source advanced packaging and chiplet connectivity framework designed to enable modular, high-bandwidth AI and HPC architectures. AGPLv3
+
+[**ClearSignal**](https://roxanneardary.com/clearsignal/)  
+[Current ClearSignal specification](https://roxanneardary.com/clearsignal-specification/)  
+Maps telecom companies, infrastructure, ownership hierarchies, and coverage worldwide with transparent, verifiable data. AGPLv3
+
+[**CodeClear**](https://roxanneardary.com/codeclear/)  
+[Current CodeClear specification](https://roxanneardary.com/codeclear-specification/)  
+An open source AI platform that analyzes laws, detects validity and contradictions, and maps public funding for full governance transparency. AGPLv3
+
+[**CodexAtlas**](https://roxanneardary.com/codexatlas/)  
+[Current CodexAtlas specification](https://roxanneardary.com/codexatlas-specification/)  
+Hybrid AI connecting global legal systems to build a knowledge graph with predictive reasoning and public summaries. AGPLv3
+
+[**Conduit Systems**](https://roxanneardary.com/conduitsystems/)  
+An open-source system architecture platform for simulation-driven chiplet integration and data movement optimization in modern AI and high-performance computing systems. AGPLv3
+
+[**ConstitutionTrace**](https://roxanneardary.com/constitutiontrace/)  
+[Current ConstitutionTrace specification](https://roxanneardary.com/constitutiontrace-specification/)  
+Structured-truth engine turning raw court records into verifiable, bias-resistant factual timelines. AGPLv3
+
+[**CortexLoop**](https://roxanneardary.com/cortexloop/)  
+[Current CortexLoop specification](https://roxanneardary.com/cortexloop-specification/)  
+A human-in-the-loop AI orchestration system that enforces transparent, structured, and auditable reasoning with full user control over every decision and execution step. AGPLv3
+
+[**CryptaVault**](https://roxanneardary.com/cryptavault/)  
+[Current CryptaVault specification](https://roxanneardary.com/cryptavault-specification/)  
+CryptaVault is an open-source, zero-knowledge, end-to-end encrypted cloud storage system designed for secure cross-device synchronization, compression-optimized storage, and full user data ownership. AGPLv3
+
+[**CryptoCradle**](https://roxanneardary.com/cryptocradle/)  
+[Current CryptoCradle specification](https://roxanneardary.com/cryptocradle-specification/)  
+Global startup accelerator for fractional investments, multi-currency funding, and blockchain equity tracking. AGPLv3
+
+[**CurrenSee**](https://roxanneardary.com/currensee/)  
+An open-source platform that reveals the corporate ownership and complete supply chain behind all U.S. energy sources. AGPLv3
+
+[**DecisionAI**](https://roxanneardary.com/decisionai/)  
+An open-source AI financial intelligence platform that simplifies investment disclosures, explains shareholder voting, and delivers forecasting and regulatory-aware insights to support informed financial decisions. AGPLv3
+
+[**DocRewrite**](https://roxanneardary.com/docrewrite/)  
+AI tool for searching and rewriting documents/websites according to custom rules with automation and enterprise-ready features. AGPLv3
+
+[**DividenCity**](https://roxanneardary.com/dividencity/)  
+[Current DividenCity specification](https://roxanneardary.com/dividencity-specification/)  
+Enables resource-backed Universal Basic Income (UBI) by tracking revenue, public resource usage, and surplus budgets. AGPLv3
+
+[**Earthmesh**](https://roxanneardary.com/earthmesh/)  
+Environmental intelligence platform monitoring air, water, soil, noise, and flood conditions in real-time with predictive analytics. AGPLv3
+
+[**EnerAgent**](https://roxanneardary.com/eneragent/)  
+AI energy management platform optimizing usage, forecasting, and sustainability. AGPLv3
+
+[**EquaWorld**](https://roxanneardary.com/equaworld/)  
+Desktop app calculating lifecycle costs of products/services and distributing costs fairly per user. AGPLv3
+
+[**ExitCompute**](https://roxanneardary.com/exitcompute/)  
+[Current ExitCompute specification](https://roxanneardary.com/exitcompute-specification/)  
+AI platform combining macroeconomic signals and portfolio risk models for financial decision-making. AGPLv3
+
+[**FieldCell Systems**](https://roxanneardary.com/fieldcellsystems/)  
+Open-source hydrogen energy storage system designed to replace disposable battery infrastructure with modular, repairable, and long-duration power storage for homes, farms, and microgrids. AGPLv3
+
+[**FiscalTruth**](https://roxanneardary.com/fiscaltruth/)  
+[Current FiscalTruth specification](https://roxanneardary.com/fiscaltruth-specification/)  
+An open-source civic watchdog and whistleblower platform that tracks public spending, detects financial anomalies, and empowers citizens with full transparency into how tax dollars are allocated and used. AGPLv3
+
+[**FlexNode**](https://roxanneardary.com/flexnode/)  
+Multi-backend storage virtualization API for edge and IoT devices supporting automation and observability. AGPLv3
+
+[**FoodLab**](https://roxanneardary.com/foodlab/)  
+[Current FoodLab specification](https://roxanneardary.com/foodlab-specification/)  
+An open-source transparency database tracking food brands, detected chemicals, scientific studies, and related legislation to provide fully traceable, evidence-based insight into food safety. AGPLv3
+
+[**GapVision**](https://roxanneardary.com/gapvision/)  
+Platform tracking and visualizing compensation data to highlight and close gender pay gaps with AI analytics. AGPLv3
+
+[**GitPatrol**](https://roxanneardary.com/gitpatrol/)  
+An open-source AI that enforces license compliance, tracks attribution, and ensures minimal, token-efficient files in Git repositories. AGPLv3
+
+[**GlyphWorks**](https://roxanneardary.com/glyphworks/)  
+[Current GlyphWorks specification](https://roxanneardary.com/glyphworks-specification/)  
+An open-source AI system that translates mission statements and core values into explainable, vector-based logo and identity designs through semantic-to-symbolic generation. AGPLv3
+
+[**GreenMile**](https://roxanneardary.com/greenmile/)  
+An open-source CO₂e calculator for measuring, tracking, and reducing travel-related carbon emissions, with a focus on Scope 3 business travel analytics and reporting. AGPLv3
+
+[**GuardianEcho**](https://roxanneardary.com/guardianecho/)  
+An open-source, encrypted, identity-verified whistleblower reporting platform that enables families to safely submit and track reports of institutional threats while preserving strict privacy and anonymity protections. AGPLv3
+
+[**HabitaSense**](https://roxanneardary.com/habitasense/)  
+[Current HabitaSense specification](https://roxanneardary.com/habitasense-specification/)  
+An open-source AI-powered platform that delivers transparent, data-driven analysis of rental and home ownership markets. AGPLv3
+
+[**HelixERP**](https://roxanneardary.com/helixerp/)  
+Self-hosted ERP with finance, inventory, HR, CRM, and workflow automation, enhanced with AI insights. AGPLv3
+
+[**HARMONYFLOW**](https://roxanneardary.com/harmonyflow/)  
+AI platform guiding users toward win/win decisions with ethical reasoning, predictive modeling, and transparency. AGPLv3
+
+[**Immutable**](https://roxanneardary.com/immutable/)  
+An open-source, encrypted life tracking and identity record system designed to securely preserve, verify, and unify citizen records across legal, governmental, and historical systems. AGPLv3
+
+[**IndustriVerse**](https://roxanneardary.com/industriverse/)  
+AI-powered platform mapping, analyzing, and optimizing the U.S. industrial infrastructure from ore deposits to manufacturing. AGPLv3
+
+[**InfraOpen**](https://roxanneardary.com/infraopen/)  
+Open-source platform providing state-by-state electricity and internet provider profiles, compliance, and sustainability metrics. AGPLv3
+
+[**InstantIndex**](https://roxanneardary.com/instantindex/)  
+Privacy-first, locally hosted search engine with adaptive AI learning and optional reward modules. AGPLv3
+
+[**LexiTown**](https://roxanneardary.com/lexitown/)  
+Multilingual chat platform with AI learning community-specific slang and preserving community voices. AGPLv3
+
+[**LightThroughWords**](https://roxanneardary.com/lightthroughwords/)  
+Platform analyzing historical texts to uncover emotional patterns and shared human wisdom. AGPLv3
+
+[**LotusGraph**](https://roxanneardary.com/lotusgraph/)  
+Hybrid AI-ready graph database with Rust core, Python API, real-time streaming, GNN support, and edge/IoT deployment. AGPLv3
+
+[**LittleCode**](https://roxanneardary.com/littlecode/)  
+[Current LittleCode specification](https://roxanneardary.com/littlecode-specification/)  
+AI design canvas converting natural language prompts into production-ready front-end code. AGPLv3
+
+[**LuminaMine**](https://roxanneardary.com/luminamine/)  
+An open-source, AI-assisted multi-coin cryptocurrency miner designed for efficiency, transparency, and community-driven innovation. AGPLv3
+
+[**MediNetAI**](https://roxanneardary.com/medinet-ai/)  
+AI platform for medical/dental image analysis with multi-modal disease detection, predictive modeling, and patient engagement. AGPLv3
+
+[**MedIQ**](https://roxanneardary.com/mediq/)  
+[Current MedIQ specification](https://roxanneardary.com/mediq-specifications/)  
+AI platform automating Medicaid-to-Medicare transitions with verification, fraud detection, and encryption. AGPLv3
+
+[**Mindora**](https://roxanneardary.com/mindora/)  
+[Current Mindora specification](https://roxanneardary.com/mindora-specification/)  
+AI tutor delivering personalized, source-verified lessons across all subjects with interactive visualizations. AGPLv3
+
+[**NeuroText**](https://roxanneardary.com/neurotext/)  
+AI platform turning messaging prompts into code, apps, and projects with multi-platform integration. AGPLv3
+
+[**NextState**](https://roxanneardary.com/nextstate/)  
+AI platform empowering citizens to track and optimize dividends from state-owned resources. AGPLv3
+
+[**Nimbus**](https://roxanneardary.com/nimbus/)  
+An open-source global weather app providing hyperlocal forecasts, real-time updates, and verifiable data.
+
+[**Nullify**](https://roxanneardary.com/nullify/)  
+Open source centralized data retention and deletion system with secure, policy-driven automation and full auditability. AGPLv3
+
+[**Oneiros**](https://roxanneardary.com/oneiros/)  
+AI platform interpreting recurring dreams about feminine figures, tracking emotional growth, attachment patterns, and relational readiness. AGPLv3
+
+[**Open Ad Intelligence Network (OAIN)**](https://roxanneardary.com/open-ad-intelligence-network/)  
+An open-source AI-powered advertising intelligence system that enables automated ad creation, cross-platform tracking, predictive optimization, and transparent revenue sharing across contributors. AGPLv3
+
+[**OpenFiscal**](https://roxanneardary.com/openfiscal/)  
+Open-source financial management platform for transparent budgeting, accounting, and reporting. AGPLv3
+
+[**OpenLabor Model**](https://roxanneardary.com/openlabor-model/)  
+An open-source framework that converts complex compensation structures into transparent, comparable economic value by normalizing wages, benefits, taxes, and cost of living into a real effective hourly rate. AGPLv3
+
+[**OpenShare**](https://roxanneardary.com/openshare/)  
+Platform helping subscription businesses adopt equitable profit-sharing with AI guidance. AGPLv3
+
+[**OperatorFirst**](https://roxanneardary.com/operatorfirst/)  
+See what your systems actually experience: an open-source, self-hosted observability platform with distributed probes, cryptographic verification, and consensus-based monitoring for operator-owned infrastructure. AGPLv3
+
+[**OptiRank**](https://roxanneardary.com/optirank/)  
+An open-source SEO and LLM optimization tool that analyzes existing website content and provides actionable insights to improve search rankings, semantic clarity, and AI discoverability. AGPLv3
+
+[**OrePulse**](https://roxanneardary.com/orepulse/)  
+Tracks magnetic minerals in the U.S. with geospatial data, corporate intelligence, and predictive analytics. AGPLv3
+
+[**PathAI**](https://roxanneardary.com/pathai/)  
+Fleet management platform automating compliance, GPS tracking, and predictive maintenance reporting. AGPLv3
+
+[**PayTerrain**](https://roxanneardary.com/payterrain/)  
+[Current PayTerrain specification](https://roxanneardary.com/payterrain-specification/)  
+Tracks real wages and cost-of-living adjustments, providing analytics for fair compensation. AGPLv3
+
+[**PhiTrack**](https://roxanneardary.com/phitrack/)  
+Open-source platform that monitors, analyzes, and visualizes PHI (Protected Health Information) transmissions with AI-driven insights, dashboards, alerts, and predictive risk scoring while maintaining human oversight. AGPLv3
+
+[**PicPorter**](https://roxanneardary.com/picporter/)  
+[Current PicPorter specification](https://roxanneardary.com/picporter-specification/)  
+Drag-and-drop uploader for images, videos, and files with flexible backend storage and previews. AGPLv3
+
+[**PixPay**](https://roxanneardary.com/pixpay/)  
+Pay-per-share advertising platform rewarding users for sharing images and videos with analytics and privacy. AGPLv3
+
+[**Plantellect**](https://roxanneardary.com/plantellect/)  
+AI gardening platform identifying plants, guiding permaculture, and providing sustainable garden advice. AGPLv3
+
+[**PopMuseData**](https://roxanneardary.com/popmusedata/)  
+AI-driven analytics mapping relationships between birthrates and creativity globally. AGPLv3
+
+[**PromptWave**](https://roxanneardary.com/promptwave/)  
+AI companion guiding creators through step-by-step image/video generation with real-time suggestions and iterative improvements. AGPLv3
+
+[**ProvenArt**](https://roxanneardary.com/provenart/)  
+[Current ProvenArt specification](https://roxanneardary.com/provenart-specification/)  
+Platform allowing creators to securely monetize verified content with fair revenue distribution. AGPLv3
+
+[**PulseNode**](https://roxanneardary.com/pulsenode/)  
+Gives industries their own AI-driven persona, delivering insights, reports, and trend analysis with customizable frontend. AGPLv3
+
+[**QGuardian**](https://roxanneardary.com/qguardian/)  
+An open-source quantum computing platform that enforces fidelity and ensures reliable circuit execution across compatible hardware. AGPLv3
+
+[**QGuardian Registry**](https://roxanneardary.com/qguardian-registry/)  
+An open-source quantum hardware compatibility registry that standardizes device capabilities to enable automatic matching and execution across quantum systems. AGPLv3
+
+[**QuantumLingua**](https://roxanneardary.com/quantumlingua/)  
+[Current QuantumLingua specification](https://roxanneardary.com/quantumlingua-specification/)  
+High-speed AI translation platform supporting text, audio, images, and video with privacy-first design. AGPLv3
+
+[**QuantumLock**](https://roxanneardary.com/quantumlock/)  
+[Current QuantumLock specification](https://roxanneardary.com/quantumlock-specification/)  
+Quantum-resistant Bitcoin protocol securing digital assets against future quantum computing threats. AGPLv3
+
+[**QuantumPay**](https://roxanneardary.com/quantumpay/)  
+An open-source, next-generation payment network enabling fast, secure, and transparent global transactions. AGPLv3
+
+[**RAISE**](https://roxanneardary.com/raise/)  
+AI early warning system predicting hazards and delivering actionable alerts for floods, storms, wildfires, disease outbreaks, and more. AGPLv3
+
+[**RegenMatrix**](https://roxanneardary.com/regenmatrix/)  
+AI-controlled regenerative energy system for vehicles optimizing energy recovery and efficiency. AGPLv3
+
+[**RevealAI**](https://roxanneardary.com/revealai/)  
+Platform analyzing search engines, social media feeds, and recommendation systems to explain content ranking and visibility. AGPLv3
+
+[**SafeForge**](https://roxanneardary.com/safeforge/)  
+An open-source, AI-powered secure mobile app hub where developers can upload, share, and verify applications with encrypted data, sandboxing, and automated malware detection. AGPLv3
+
+[**SecurePath**](https://roxanneardary.com/securepath/)  
+[Current SecurePath specification](https://roxanneardary.com/securepath-specification/)  
+Enterprise-grade AI evaluation and regulatory compliance framework with audit-ready logs and dashboards. AGPLv3
+
+[**SelfRoot**](https://roxanneardary.com/selfroot/)  
+SelfRoot is an open-source deterministic identity infrastructure system that enables passwordless authentication by converting live human presence into cryptographic proof without storing biometric data or relying on centralized identity providers. AGPLv3
+
+[**Semantic Firewall**](https://roxanneardary.com/semantic-firewall/)  
+A zero-trust privacy layer that transforms prompts before they reach an LLM, ensuring AI only processes abstracted intent while sensitive data remains local and protected. AGPLv3
+
+[**ShellFinder**](https://roxanneardary.com/shellfinder/)  
+Forensic AI tracking OTC companies, founders, subsidiaries, and assets to uncover hidden ownership structures. AGPLv3
+
+[**ShellScan**](https://roxanneardary.com/shellscan/)  
+[Current ShellScan specification](https://roxanneardary.com/shellscan-specification/)  
+Platform mapping corporate ownership networks, shell companies, and financial institutions with AI-driven analytics. AGPLv3
+
+[**SignalCredit API**](https://roxanneardary.com/signalcreditapi/)  
+A modern open-source, consent-driven credit computation API that generates transparent, explainable financial scoring on demand without storing permanent credit files. AGPLv3
+
+[**Shoebox+**](https://roxanneardary.com/shoebox/)  
+AI platform maximizing Health Savings Account benefits with tracking, IRS compliance, and investment recommendations. AGPLv3
+
+[**Singularity**](https://roxanneardary.com/singularity/)  
+Universal SDK connecting developers to any API/LLM with standardized responses, auth, rate-limiting, and plugin support. AGPLv3
+
+[**SmartSmile**](https://roxanneardary.com/smartsmile/)  
+AI platform helping U.S. patients compare dental pricing, verify specials, detect upsells, and find trustworthy care. AGPLv3
+
+[**ScribeVault**](https://roxanneardary.com/scribevault/)  
+[Current ScribeVault specification](https://roxanneardary.com/scribevault-specification/)  
+AI-driven clinical documentation platform generating HIPAA-compliant medical notes with voice commands, templates, and secure export. AGPLv3
+
+[**StatuteMind**](https://roxanneardary.com/statutemind/)  
+[Current StatuteMind specification](https://roxanneardary.com/statutemind-specification/)  
+AI module ensuring LLM responses comply with laws and provide risk scoring and legal guidance. AGPLv3
+
+[**StructIQ**](https://roxanneardary.com/structiq/)  
+[Current StructIQ specification](https://roxanneardary.com/structiq-specification/)  
+AI-assisted structural engineering platform optimizing building designs with digital twin capabilities. AGPLv3
+
+[**SynapCache**](https://roxanneardary.com/synapcache/)  
+[Current SynapCache specification](https://roxanneardary.com/synapcache-specification/)  
+Distributed caching system for LLM outputs with predictive intelligence and multi-cloud deployment. AGPLv3
+
+[**SynchroFab**](https://roxanneardary.com/synchrofab/)  
+[Current SynchroFab specification](https://roxanneardary.com/synchrofab-specification/)  
+AI-driven smart factory platform integrating edge-cloud intelligence, robotics, IoT, and sustainability features. AGPLv3
+
+[**TerraRoam**](https://roxanneardary.com/terraroam/)  
+An AI-powered, vehicle-aware open-source travel intelligence platform for safe routing, camping discovery, and real-time trip planning. AGPLv3
+
+[**TownIntel**](https://roxanneardary.com/townintel/)  
+[Current TownIntel specification](https://roxanneardary.com/townintel-specification/)  
+Tracks rental registrations, landlord certifications, and census discrepancies at the town level with analytics and predictive insights. AGPLv3
+
+[**TruthInBilling**](https://roxanneardary.com/truthinbilling/)  
+[Current TruthInBilling specification](https://roxanneardary.com/truthinbilling-specification/)  
+An open-source, privacy-preserving billing transparency platform that verifies and analyzes real-world invoices to detect systemic discrepancies between advertised pricing and actual charges. AGPLv3
+
+[**TruthVIN**](https://roxanneardary.com/truthvin/)  
+An open-source, transparent vehicle valuation system that replaces opaque pricing guides with real market data and verifiable algorithms. AGPLv3
+
+[**UniversalPegFramework**](https://roxanneardary.com/universalpegframework/)  
+[Current UniversalPegFramework specification](https://roxanneardary.com/universalpegframework-specification/)  
+Modular protocol for pegging cryptocurrencies or fiat assets to reference assets with governance and treasury integration. AGPLv3
+
+[**Umbrix**](https://roxanneardary.com/umbrix/)  
+[Current Umbrix specification](https://roxanneardary.com/umbrix-specification/)  
+Open-source VPN with multi-node chaining, AI-assisted privacy, and post-quantum-ready cryptography. AGPLv3
+
+[**Vaultica**](https://roxanneardary.com/vaultica/)  
+Next-Gen, lightweight open-source photo archive and personal photobook app. AGPLv3
+
+[**Velyndor**](https://roxanneardary.com/velyndor/)  
+An open source AI-driven MMO where players explore, craft, fight, and leave a lasting legacy in a dynamic world. AGPLv3
+
+[**VeriChain**](https://roxanneardary.com/verichain/)  
+An open-source AI-powered truth verification system that analyzes public data to generate evidence-based, probabilistic truth assessments with full transparency and explainability. AGPLv3
+
+[**VeritasVote**](https://roxanneardary.com/veritasvote/)  
+[Current VeritasVote specification](https://roxanneardary.com/veritasvote-specification/)  
+Open-source, tamper-evident in-person voting machine with auditable, verifiable, paper-backed votes. AGPLv3
 
   ---
 
