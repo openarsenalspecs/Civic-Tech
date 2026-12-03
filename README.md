@@ -401,11 +401,22 @@ An open-source AI-powered truth verification system that analyzes public data to
 [Current VeritasVote specification](https://roxanneardary.com/veritasvote-specification/)  
 Open-source, tamper-evident in-person voting machine with auditable, verifiable, paper-backed votes. AGPLv3
 
-  ---
+---
 
-# Specification Branding License (SBL)
+## Specification Branding License (SBL)
+### Standard
+- Fully AGPL-3.0+ compliant system
+- Copyleft enforced for network deployments
+- Required attribution:
+  - Roxanne Ardary
+  - https://www.roxanneardary.com/
 
-Buy the Basket: [https://roxanneardary.com/civic-tech/](https://roxanneardary.com/civic-tech/)  
+### Optional
+
+- **Specification Branding License (SBL)**
+  - Attribution-free commercial deployment
+  - Pricing based on scale, usage, and deployment scope
+  - Buy the Basket: [https://roxanneardary.com/civic-tech/](https://roxanneardary.com/civic-tech/)
 
 ---
 
